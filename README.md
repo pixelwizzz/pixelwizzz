@@ -1,5 +1,15 @@
 # 💫 About Me:
-Currently working on backend systems, cloud-native applications, DevOps workflows, and infrastructure automation projects.<br><br>Looking to collaborate on backend engineering, scalable APIs, cloud infrastructure, and open-source DevOps projects.<br><br>Looking for help with Kubernetes, Terraform, distributed systems, observability, and production-grade cloud architecture.<br><br>Currently learning Spring Boot, Kubernetes, Terraform, cloud computing, CI/CD pipelines, and scalable system design.<br><br>Ask me about FastAPI, Node.js, REST APIs, Docker, backend architecture, authentication systems, and DevOps fundamentals.<br><br>Fun fact: I enjoy deploying and scaling backend systems almost as much as building them.<br>
+🔭 Currently working on backend-focused projects involving FastAPI, Node.js, Docker, Supabase, and cloud deployments.
+
+🤝 Looking to collaborate on backend systems, DevOps tools, API platforms, automation workflows, and developer infrastructure projects.
+
+🆘 Looking for help with Kubernetes, Terraform, cloud architecture, observability, and scaling systems for production.
+
+🌱 Currently learning Spring Boot, cloud infrastructure, CI/CD pipelines, container orchestration, and distributed systems.
+
+💬 Ask me about FastAPI, REST APIs, Dockerization, authentication systems, backend architecture, and DevOps fundamentals.
+
+⚡ Fun fact: I spend more time deploying projects and optimizing workflows than choosing frontend colors.<br>
 
 
 # 💻 Tech Stack:
